@@ -6,7 +6,13 @@
       "mcp__playwright__browser_evaluate",
       "mcp__playwright__browser_snapshot",
       "mcp__playwright__browser_click",
-      "Bash(/C/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe *)"
+      "Bash(/C/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe *)",
+      "Bash(mvn compile *)",
+      "PowerShell(Get-Command *)"
     ]
-  }
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "playwright"
+  ]
 }
